@@ -2,7 +2,7 @@
 
 不是只给一个对错标签，而是把每一步运算的输入量纲、规则和输出串起来，定位到出错的子表达式。
 
-[English](README.md) · [完整语义](docs/semantics.md)
+[在线调试公式](https://loaff123.github.io/dimsleuth/) · [English](README.md) · [完整语义](docs/semantics.md)
 
 ## 一个例子
 

@@ -4,7 +4,7 @@
 
 A local-first visual debugger for the **dimensions** of physics formulas. See the exact subexpression that fails, inspect every operation's rule and inputs, and try a repair without losing the trail.
 
-**[中文指南](README.zh-CN.md) · [Language & limits](docs/semantics.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)**
+**[Try the formula debugger](https://loaff123.github.io/dimsleuth/) · [中文指南](README.zh-CN.md) · [Language & limits](docs/semantics.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md)**
 
 ```text
 x = v*t + a*t
